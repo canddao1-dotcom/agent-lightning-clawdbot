@@ -1,0 +1,10 @@
+version: '3.8'
+services:
+  agent-lightning:
+    build: .
+    ports:
+      - "3456:3456"
+    volumes:
+      - ./data:/app/data
+    environment:
+      - NODE_ENV=production

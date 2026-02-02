@@ -1,0 +1,10 @@
+# Agent Lightning Bridge - Python Dependencies
+# For converting Clawdbot traces to Agent Lightning format
+
+# No external dependencies required - uses only Python stdlib
+# (json, dataclasses, datetime, pathlib, typing, hashlib, uuid, enum)
+
+# Optional dependencies for extended functionality:
+# pandas>=2.0.0          # For DataFrame-based analysis
+# pyarrow>=12.0.0        # For Parquet export
+# tqdm>=4.65.0           # For progress bars on large datasets

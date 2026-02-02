@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+
+# Runtime data
+traces/
+data/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Build artifacts
+dist/
+build/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Config (use config.example.json as template)
+config.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+.eggs/
+*.egg-info/
+.pytest_cache/
+venv/
+.venv/
+
+# Secrets (never commit)
+*.pem
+*.key
+*-keystore.json
+*-password

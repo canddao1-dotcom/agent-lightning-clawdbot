@@ -1,0 +1,60 @@
+{
+  "name": "@canddao/agent-lightning-clawdbot",
+  "version": "1.0.0",
+  "description": "Agent Lightning tracing integration for Clawdbot - OpenTelemetry-compatible telemetry with RL reward signals",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "exports": {
+    ".": "./src/index.js",
+    "./adapter": "./src/clawdbot-adapter.js",
+    "./tracer": "./src/tool-tracer.js",
+    "./rewards": "./src/reward-collector.js",
+    "./emitter": "./src/trace-emitter.js",
+    "./storage": "./src/trace-storage.js"
+  },
+  "scripts": {
+    "test": "node src/trace-emitter.js --test && node src/tool-tracer.js --test && node src/config-loader.js --test",
+    "demo": "node src/bootstrap.js",
+    "test:rewards": "node src/reward-collector.js"
+  },
+  "keywords": [
+    "clawdbot",
+    "agent-lightning",
+    "tracing",
+    "telemetry",
+    "opentelemetry",
+    "llm",
+    "ai-agent",
+    "reinforcement-learning",
+    "rewards",
+    "defi"
+  ],
+  "author": "CanDDAO",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/canddao/agent-lightning-clawdbot"
+  },
+  "bugs": {
+    "url": "https://github.com/canddao/agent-lightning-clawdbot/issues"
+  },
+  "homepage": "https://github.com/canddao/agent-lightning-clawdbot#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "src/",
+    "bridge/",
+    "config.example.json",
+    "LICENSE",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "clawdbot": ">=1.0.0"
+  },
+  "peerDependenciesMeta": {
+    "clawdbot": {
+      "optional": true
+    }
+  }
+}
